@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Press+Start+2P&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-pixel: 'Press Start 2P', monospace;
+  --font-bubbly: 'Fredoka', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer utilities {
+  .font-pixel { font-family: var(--font-pixel); }
+  .font-bubbly { font-family: var(--font-bubbly); }
+  
+  .mario-border { 
+    border: 4px solid #000; 
+  }
+  
+  .mario-shadow { 
+    box-shadow: 4px 4px 0px #000; 
+  }
+  
+  .mario-shadow-lg { 
+    box-shadow: 6px 6px 0px #000; 
+  }
+  
+  .mario-btn {
+    border: 4px solid #000;
+    box-shadow: 0 6px 0px #000;
+  }
+  
+  .mario-btn:active:not(:disabled) {
+    transform: translateY(4px);
+    box-shadow: 0 2px 0px #000;
+  }
+
+  .mario-btn:disabled {
+    box-shadow: 0 2px 0px #000;
+    transform: translateY(4px);
+  }
+
+  .cloud-bg {
+    background: radial-gradient(circle at 20% 30%, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0) 15%),
+                radial-gradient(circle at 80% 60%, rgba(255,255,255,0.6) 0%, rgba(255,255,255,0) 20%);
+  }
+}
